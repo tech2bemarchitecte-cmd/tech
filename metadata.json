@@ -1,0 +1,5 @@
+{
+  "name": " Générateur de Rendu Architectural IA 4.0",
+  "description": "Une application web basée sur l'IA pour générer des rendus architecturaux professionnels à partir d'une image ou d'un prompt textuel.",
+  "requestFramePermissions": []
+}
